@@ -120,3 +120,4 @@ ecommerce-customer-analytics/
 ├── Research/
 ├── Written_Report.docx               # Project written report
 └── README.md
+```
