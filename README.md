@@ -68,6 +68,3 @@ ecommerce-customer-analytics/
 └── Written_Report.docx              # Project written report
 │
 └── README.md                             # Project documentation homepage
-│   └── Written_Report.docx              # Project written report
-│
-└── README.md                             # Project documentation homepage
