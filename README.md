@@ -1,12 +1,15 @@
 # ecommerce-customer-analytics
+
 ## Executive Summary
-This project delivers an end-to-end customer analytics pipeline and interactive Power BI dashboard evaluated on transaction-level e-commerce data. By applying **RFM (Recency, Frequency, Monetary) Scoring** and **Cohort Analysis**, this project translates raw transactional records into actionable behavioral insights for customer retention and marketing ROI optimization.
+This project delivers an end-to-end customer analytics pipeline and interactive Power BI dashboard evaluated on e-commerce transaction data (`Online Retail II`)[cite: 7]. By combining **RFM (Recency, Frequency, Monetary) Scoring**, **12-Month Projected CLV**, and **Cohort Analysis**, the project translates raw transaction records into actionable insights for customer retention and marketing ROI optimization[cite: 7, 12, 13, 14].
+
 ## Key Performance Indicators (KPIs)
-* **Total Revenue:** $8.91M
-* **Total Completed Orders:** 18,532
-* **Unique Customers:** 4,338
-* **Core VIP Revenue Contribution:** $6.84M (~76.8% of total revenue driven by 1,268 VIP customers)
-* ## Dashboard Visual Previews
+- **Total Revenue:** $8.91M ($8,911,425.90 across 397,885 cleaned rows)[cite: 4, 8, 9]
+- **Total Completed Orders:** 18,532[cite: 9]
+- **Unique Customers:** 4,338[cite: 4, 9]
+- **Core VIP Revenue Contribution:** $6.84M (~76.8% of total revenue driven by 1,268 VIP / Champions customers)[cite: 12]
+
+## Dashboard Visual Previews
 
 ### 1. Executive Dashboard Overview (Unfiltered)
 ![Dashboard Overview](./screenshots/overview.png)
@@ -19,6 +22,13 @@ This project delivers an end-to-end customer analytics pipeline and interactive 
 
 ### 4. Customer-Level Table Preview
 ![Customer Details](./screenshots/customer_details.png)
+
+### 5. Updated Dashboard View 1
+![Updated Dashboard View 1](./screenshots/<new_screenshot_1.png>)
+
+### 6. Updated Dashboard View 2
+![Updated Dashboard View 2](./screenshots/<new_screenshot_2.png>)
+
 ## Customer Segment Distribution
 
 | RFM Segment | Customer Count | Base Percentage | Business Focus & Action |
@@ -27,25 +37,30 @@ This project delivers an end-to-end customer analytics pipeline and interactive 
 | **VIP / Champions** | 1,268 | 29.23% | Loyalty rewards, early product access, VIP concierge |
 | **At-Risk / Need Attention** | 940 | 21.58% | Re-engagement offers before complete churn |
 | **Loyal Customers** | 840 | 19.43% | Cross-selling and upselling higher-margin products |
+
 ## Repository Structure
 ```text
-RFM-Customer-Segmentation-PowerBI/
+ecommerce-customer-analytics/
+│
+├── C&C Analytics.ipynb                 # Exploratory analysis, KPIs, sales trends & cohort heatmap
+├── Final_analysis.ipynb                  # Final pipeline for RFM segments, 12M CLV & CSV exports
 │
 ├── data/
-│   ├── online_retail_cleaned.csv         # Cleaned transactional dataset
-│   └── rfm_segments.csv                  # RFM scores & segment classifications
+│   ├── online_retail_cleaned.zip         # Cleaned retail data archive
+│   ├── rfm_segments.csv                  # RFM scores, segments & 12-month CLV projections
+│   ├── cohort_retention.csv              # Monthly cohort retention metrics
+│   └── cohort_retention_matrix.csv       # Cohort retention matrix for Power BI heatmap
 │
 ├── dashboard/
-│   ├── Customer_Analytics_Dashboard.pbix # Source Power BI file
-│   └── Dashboard_Export.pdf              # Exported static PDF report
+│   └── Power BI dashboard.pbix           # Interactive Power BI report
 │
 ├── screenshots/
 │   ├── overview.png                      # Full dashboard overview screenshot
 │   ├── rtm_segments.png                  # RFM segments distribution screenshot
 │   ├── segment_revenue.png               # Segment revenue breakdown screenshot
-│   └── customer_details.png              # Customer-level table preview screenshot
+│   ├── customer_details.png              # Customer-level table preview screenshot
+│   ├── <new_screenshot_1.png>            # Newly added dashboard screenshot
+│   └── <new_screenshot_2.png>            # Newly added dashboard screenshot
 │
-├── research/
-│   └── Written_Report.pdf                # 3–5 Page Progress & Final Report
-│
+├── Research/                             # Project research files
 └── README.md                             # Project documentation homepage
