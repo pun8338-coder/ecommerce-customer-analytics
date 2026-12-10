@@ -1,4 +1,4 @@
-# ecommerce-customer-analytics
+# Ecommerce-customer-analytics
 
 ## Executive Summary
 This project delivers an end-to-end customer analytics pipeline and interactive Power BI dashboard evaluated on e-commerce transaction data (`Online Retail II`)[cite: 7]. By combining **RFM (Recency, Frequency, Monetary) Scoring**, **12-Month Projected CLV**, and **Cohort Analysis**, the project translates raw transaction records into actionable insights for customer retention and marketing ROI optimization[cite: 7, 12, 13, 14].
@@ -12,22 +12,22 @@ This project delivers an end-to-end customer analytics pipeline and interactive 
 ## Dashboard Visual Previews
 
 ### 1. Executive Dashboard Overview (Unfiltered)
-![Dashboard Overview](./screenshots/overview.png)
+![Dashboard Overview](./screenshots/overview.png.png)[cite: 18]
 
 ### 2. RFM Segment Distribution View
-![RFM Segments](./screenshots/rtm_segments.png)
+![RFM Segments](./screenshots/rfm_segments.png.png)[cite: 18]
 
 ### 3. Segment Revenue Contribution View
-![Segment Revenue](./screenshots/segment_revenue.png)
+![Segment Revenue](./screenshots/segment_revenue.png.png)[cite: 18]
 
 ### 4. Customer-Level Table Preview
-![Customer Details](./screenshots/customer_details.png)
+![Customer Details](./screenshots/customer_details.png.png)[cite: 18]
 
-### 5. Updated Dashboard View 1
-![Updated Dashboard View 1](./screenshots/<new_screenshot_1.png>)
+### 5. Updated RFM Segment Visual
+![Updated RFM Segment Visual](./screenshots/rfmsegment.png)[cite: 18]
 
-### 6. Updated Dashboard View 2
-![Updated Dashboard View 2](./screenshots/<new_screenshot_2.png>)
+### 6. Cohort Retention Visual
+![Cohort Retention Visual](./screenshots/Cohort%20retention.png)[cite: 18]
 
 ## Customer Segment Distribution
 
@@ -52,15 +52,19 @@ ecommerce-customer-analytics/
 │   └── cohort_retention_matrix.csv       # Cohort retention matrix for Power BI heatmap
 │
 ├── dashboard/
-│   └── Power BI dashboard.pbix           # Interactive Power BI report
+│   ├── Power BI dashboard.pbix           # Power BI report file
+│   └── dashboard.pbix                    # Renamed Power BI report file
 │
 ├── screenshots/
-│   ├── overview.png                      # Full dashboard overview screenshot
-│   ├── rtm_segments.png                  # RFM segments distribution screenshot
-│   ├── segment_revenue.png               # Segment revenue breakdown screenshot
-│   ├── customer_details.png              # Customer-level table preview screenshot
-│   ├── <new_screenshot_1.png>            # Newly added dashboard screenshot
-│   └── <new_screenshot_2.png>            # Newly added dashboard screenshot
+│   ├── README.md                         # Screenshots directory documentation
+│   ├── overview.png.png                  # Full dashboard overview screenshot
+│   ├── rfm_segments.png.png              # RFM segments distribution screenshot
+│   ├── segment_revenue.png.png           # Segment revenue breakdown screenshot
+│   ├── customer_details.png.png          # Customer-level table preview screenshot
+│   ├── rfmsegment.png                    # Updated RFM segment visual
+│   └── Cohort retention.png              # Cohort retention visual
 │
-├── Research/                             # Project research files
+├── Research/
+│   └── Written_Report..docx              # Project written report
+│
 └── README.md                             # Project documentation homepage
