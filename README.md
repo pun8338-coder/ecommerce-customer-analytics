@@ -65,9 +65,9 @@ ecommerce-customer-analytics/
    └── Cohort retention.png              # Cohort retention visual
 
 ├── Research/
-└── Written_Report..docx              # Project written report
+└── Written_Report.docx              # Project written report
 │
 └── README.md                             # Project documentation homepage
-│   └── Written_Report..docx              # Project written report
+│   └── Written_Report.docx              # Project written report
 │
 └── README.md                             # Project documentation homepage
